@@ -21,6 +21,14 @@ Needs [pixi](https://pixi.sh), Chrome or Edge, and about 8 GB of disk. The first
 4. [Xenium transcripts](https://tissuumaps.github.io/app/4.0/?project=https://tissuumaps4.serve.scilifelab.se/examples/xenium-lung_ome-zarr_labels-points-shapes.tm4)
 5. [Mass spectrometry imaging, with a plugin](https://user.it.uu.se/~chrav452/TissUUmaps4/MSITDP_2026_12_04/?spatialdata=https%3A%2F%2Fuser.it.uu.se%2F%7Echrav452%2FTissUUmaps4%2FMSITDP_2026_12_04%2FFMP10_75_s01.zarr)
 
+## AI plugin
+
+[The AID of DIA](plugins/tissuumaps-ai-chat.js), by Alessia Giustolisi. In TissUUmaps: plugins menu > **Load plugin from file…**, or **Load plugin from URL…** with:
+
+```
+https://cdn.jsdelivr.net/gh/cavenel/tissuumaps4-workshop@main/plugins/tissuumaps-ai-chat.js
+```
+
 ## Problems
 
 - **The notebook does not start:** `pixi run check` says what is missing.
