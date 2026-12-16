@@ -1,0 +1,22 @@
+[workspace]
+name = "tissuumaps4-workshop"
+description = "Hands-on: from public Xenium data to TissUUmaps 4"
+channels = ["conda-forge"]
+platforms = ["win-64", "osx-arm64", "osx-64", "linux-64"]
+
+[dependencies]
+python = "3.12.*"
+jupyterlab = ">=4.4,<5"
+ipywidgets = "*"
+spatialdata = ">=0.8,<0.9"
+matplotlib-base = "*"
+scanpy = ">=1.11,<2"
+python-igraph = "*"
+leidenalg = "*"
+
+[pypi-dependencies]
+spatialdata-io = ">=0.7,<0.8"
+
+[tasks]
+lab = "jupyter lab xenium_to_tissuumaps.ipynb"
+check = "python check_setup.py"

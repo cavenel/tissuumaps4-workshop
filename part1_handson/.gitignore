@@ -1,0 +1,4 @@
+.pixi/
+data/
+.ipynb_checkpoints/
+__pycache__/
